@@ -1,4 +1,5 @@
 Welcome to the Early-Cancer-detection-using-AI wiki!
+
 The original dataset had many missing files and redundant image folders for each patient. After considerable effort in collecting accurate data from the dataset, We successfully compiled a four-class dataset. After 16 hours of training, our model is now capable of predicting cancer types. We have attached the model's training result image and a zip file containing lung CT scan images used to predict the cancer type by the trained AI model.
 
 The model was trained on 4 classes, namely A, B, E, and G, which represent different cancer types: Adenocarcinoma (A), Small Cell Carcinoma (B), Large Cell Carcinoma (E), and Squamous Cell Carcinoma (G).
